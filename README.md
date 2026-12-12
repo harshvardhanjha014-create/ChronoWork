@@ -200,6 +200,7 @@ Rather than treating academic work as a single submission, ChronoWork treats it 
 
 **Because the process deserves a version history too.**
 
+Note:Built as a personal proof-of-process prototype using AI-assisted code generation guided by iterative feature design and testing
 ---
 
 ## 👨‍💻 Author
