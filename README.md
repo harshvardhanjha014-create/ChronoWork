@@ -82,19 +82,10 @@ Support for documenting work through:
 ---
 
 ## 🖥️ Platform Preview
+<img width="194" height="268" alt="image" src="https://github.com/user-attachments/assets/895e3294-fdf2-4051-be5e-926bebf49f9f" />
 
-Add screenshots of your actual ChronoWork interface below.
 
-### Main Dashboard
-![ChronoWork Dashboard](screenshots/dashboard.png)
 
-### Assignment Workspace
-![Assignment Workspace](screenshots/workspace.png)
-
-### Progress Tracking
-![Progress Tracking](screenshots/progress.png)
-
-> **Adding screenshots:** Create a folder named `screenshots` in the repository and upload your platform screenshots into it. Use the same filenames as the image references above, or update the Markdown paths accordingly.
 
 ---
 
