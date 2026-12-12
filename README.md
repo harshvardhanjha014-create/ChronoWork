@@ -82,7 +82,12 @@ Support for documenting work through:
 ---
 
 ## 🖥️ Platform Preview
-<img width="194" height="268" alt="image" src="https://github.com/user-attachments/assets/895e3294-fdf2-4051-be5e-926bebf49f9f" />
+<img width="1280" height="708" alt="image" src="https://github.com/user-attachments/assets/88182173-9593-483c-ad91-9c19caab9afd" />
+
+<img width="1280" height="658" alt="image" src="https://github.com/user-attachments/assets/338ffb69-6dce-4731-b14d-35c2c7680442" />
+
+<img width="1280" height="709" alt="image" src="https://github.com/user-attachments/assets/8d2d1247-23f9-4c23-bc03-2fda48d1ca8f" />
+
 
 
 
